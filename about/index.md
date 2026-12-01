@@ -19,6 +19,13 @@ GMON, CSSK, Google Cloud Professional Cloud Security Engineer, and Elastic Certi
 <hr/>
 <br/>
 
+
+Talks
+=====
+
+[**OBTSv9: AEMonitor: Monitoring Apple Events for Malware Analysis and Detection**](https://objectivebythesea.org/v9/talks.html)
+
+
 Projects
 ========
 

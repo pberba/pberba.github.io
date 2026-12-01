@@ -10,13 +10,27 @@ permalink: /security/
 
 <h2> Collections </h2>
 
+<h3> MacOS Research</h3>
+
+<ul>
+{% assign sortedposts = site.categories.security | sort: 'date' | reverse %}
+
+{% for post in sortedposts %}  
+    {% if  post.sub_categories contains 'macos' %}
+        <li>
+            <a href="{{ post.url }}" title="{{ post.title | escape }}">{{ post.title }}</a>
+        </li>
+    {% endif %}
+{% endfor %}
+</ul>
+
 <h3> Hunting for Persistence in Linux</h3>
 
 <ul>
 {% assign sortedposts = site.categories.security | sort: 'title' %}
 
 {% for post in sortedposts %}  
-    {% if  post.sub_categories contains 'persistence' %}
+    {% if  post.sub_categories contains 'persistence' and post.sub_categories contains 'auditd' %}
         <li>
             <a href="{{ post.url }}" title="{{ post.title | escape }}">{{ post.title }}</a>
         </li>

@@ -11,14 +11,11 @@ layout: home
     </div>
     <div class="right">
         <p>
-            <b> Pepe Berba</b>. I blog about stats, security, and crypto. 
+            <b> Pepe Berba</b>. Recently I've been working on macOS research.
         </p>
         <p>
             I'm in Threat Detection and Hunting at <a
-            href="https://canva.com/">Canva</a>
-        </p>
-        <p>
-            Ex-Machine Learning Researcher at Thinking Machines and previously a SOC Engineer at Redrock IT Security.
+            href="https://canva.com/">Canva</a> I have some background in machine learning and data science.
         </p>
     </div>
 </div>
